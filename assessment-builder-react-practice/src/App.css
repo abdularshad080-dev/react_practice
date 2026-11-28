@@ -1,0 +1,15 @@
+#container {
+    width: 300px;
+    min-height: 250px;
+    padding: 20px;
+    background-color: #c5ddf4;
+    border: 2px solid #787aff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
